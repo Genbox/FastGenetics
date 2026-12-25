@@ -36,13 +36,68 @@ To use FastGenetics, describe a solution as genes, write a function that scores 
 
 ### Features
 
-| Step        | Strategies                                                                                         |
-|-------------|----------------------------------------------------------------------------------------------------|
-| Selection   | Boltzmann, Elite, Rank, Roulette wheel, Stochastic universal sampling, Tournament                  |
-| Crossover   | One-point, Two-point, Uniform, Order, Partially mapped, Cycle, Arithmetic, Blend, Simulated binary |
-| Mutation    | Uniform, Gaussian, Swap, Inversion, Bit flip, Insertion, Scramble, Polynomial, Adaptive, Composite |
-| Reinsertion | Pure, Elite, Fitness-based, Immigrant, Restart                                                     |
-| Termination | Generations, Fitness, Duration, Predicate, Stagnation, Any, All                                    |
+Each step has several strategies. The step names link to the wiki, which has the details.
+
+**[Selection](https://github.com/Genbox/FastGenetics/wiki/Selection)** picks the parents.
+
+| Strategy                      | What it does                                                      |
+|-------------------------------|-------------------------------------------------------------------|
+| Tournament                    | Draws a few solutions at random and picks the best of them        |
+| Rank                          | Gives better ranked solutions a higher chance                     |
+| Roulette wheel                | Gives each solution a chance in proportion to how good it is      |
+| Stochastic universal sampling | Like roulette wheel, but with less luck involved                  |
+| Boltzmann                     | Favors the best solutions by an amount you set with a temperature |
+| Elite                         | Picks only the best solutions                                     |
+
+**[Crossover](https://github.com/Genbox/FastGenetics/wiki/Crossover)** combines two parents into two children.
+
+| Strategy         | Genes        | What it does                                                            |
+|------------------|--------------|-------------------------------------------------------------------------|
+| One-point        | Any          | Swaps everything after a random position                                |
+| Two-point        | Any          | Swaps a random range                                                    |
+| Uniform          | Any          | Swaps each gene with a 50% chance                                       |
+| Arithmetic       | Real numbers | Picks values between the parents                                        |
+| Blend            | Real numbers | Picks values between the parents or a bit outside them                  |
+| Simulated binary | Real numbers | Picks values that are mostly close to one of the parents                |
+| Order            | Ordered      | Keeps a range from one parent, and the order of the rest from the other |
+| Partially mapped | Ordered      | Keeps a range from one parent, and most positions from the other        |
+| Cycle            | Ordered      | Keeps every gene at the position it has in one of the parents           |
+
+**[Mutation](https://github.com/Genbox/FastGenetics/wiki/Mutation)** changes the children at random.
+
+| Strategy   | Genes        | What it does                                                         |
+|------------|--------------|----------------------------------------------------------------------|
+| Uniform    | Any          | Gives a gene a new random value                                      |
+| Adaptive   | Any          | Like uniform, but changes more genes when the search is stuck        |
+| Bit flip   | Yes or no    | Flips the value                                                      |
+| Gaussian   | Real numbers | Adds a random number, where numbers close to 0 are more likely       |
+| Polynomial | Real numbers | Moves the value within its bounds, where small steps are more likely |
+| Swap       | Ordered      | Swaps two genes: `ABCDE` → `ADCBE`                                   |
+| Insertion  | Ordered      | Moves one gene to another position: `ABCDE` → `ACDBE`                |
+| Inversion  | Ordered      | Reverses a range: `ABCDE` → `AEDCB`                                  |
+| Scramble   | Ordered      | Shuffles a range: `ABCDE` → `ADBEC`                                  |
+| Composite  | Any          | Picks one of several mutations for each child                        |
+
+**[Reinsertion](https://github.com/Genbox/FastGenetics/wiki/Reinsertion)** decides who is in the next generation.
+
+| Strategy      | What it does                                                |
+|---------------|-------------------------------------------------------------|
+| Pure          | Keeps only the children                                     |
+| Elite         | Keeps the children and the best parents                     |
+| Fitness-based | Keeps the best of all parents and children                  |
+| Immigrant     | Replaces some children with new random solutions            |
+| Restart       | Starts over from the best solution when the search is stuck |
+
+**[Termination](https://github.com/Genbox/FastGenetics/wiki/Termination)** stops the search.
+
+| Strategy    | Stops                                    |
+|-------------|------------------------------------------|
+| Generations | After a number of generations            |
+| Duration    | After some time                          |
+| Fitness     | When the score reaches a target          |
+| Stagnation  | When the score has stopped improving     |
+| Predicate   | When your own condition is met           |
+| Any, All    | When any or all of several rules are met |
 
 It also supports [constraints](https://github.com/Genbox/FastGenetics/wiki/Constraints) and [parallel scoring and bounded caching](https://github.com/Genbox/FastGenetics/wiki/Running-a-search#slow-scoring).
 
