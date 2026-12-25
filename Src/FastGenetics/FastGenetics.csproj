@@ -1,0 +1,19 @@
+<Project Sdk="Genbox.Sdk.Library">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net10.0</TargetFrameworks>
+    <IncludePolyfill>
+      T:System.Runtime.CompilerServices.IsExternalInit;
+      T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute;
+      T:System.Diagnostics.CodeAnalysis.NotNullAttribute;
+      M:System.ArgumentNullException.ThrowIfNull
+    </IncludePolyfill>
+    <Description>A general-purpose genetic algorithm engine with pluggable selection, crossover, mutation, reinsertion and termination strategies.</Description>
+    <PackageTags>genetic-algorithm;evolutionary-algorithm;optimization;search</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+  </ItemGroup>
+
+</Project>

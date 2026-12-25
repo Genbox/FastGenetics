@@ -1,0 +1,8 @@
+<Project Sdk="Genbox.Sdk.Test">
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/*.json" LogicalName="Vectors.%(Filename)" />
+    <Compile Include="../FastGenetics.Benchmarks/OptimizationProblems.cs" Link="Code/OptimizationProblems.cs" />
+  </ItemGroup>
+
+</Project>

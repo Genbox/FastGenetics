@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/Repository/">
+    <File Path="README.md" />
+    <File Path="LICENSE.txt" />
+  </Folder>
+  <Folder Name="/GitHub/">
+    <File Path=".github/workflows/ci.yml" />
+    <File Path=".github/workflows/native-aot.yml" />
+    <File Path=".github/workflows/nuget-publish.yml" />
+  </Folder>
+  <Folder Name="/Configuration/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="Build.cs" />
+    <File Path="FastGenetics.sln.DotSettings" />
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="Src/FastGenetics/FastGenetics.csproj" />
+  <Project Path="Src/FastGenetics.Benchmarks/FastGenetics.Benchmarks.csproj" />
+  <Project Path="Src/FastGenetics.Tests/FastGenetics.Tests.csproj" />
+  <Project Path="Src/FastGenetics.Examples/FastGenetics.Examples.csproj" />
+</Solution>

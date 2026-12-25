@@ -1,0 +1,3038 @@
+{
+  "selections": [
+    {
+      "method": "roulette",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        2,
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        3,
+        3,
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        2,
+        3,
+        1,
+        1,
+        0,
+        2,
+        0,
+        3,
+        1,
+        1,
+        3,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        3
+      ],
+      "expected": [
+        3,
+        2,
+        3,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.40995216369628906
+      ],
+      "ints": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        3,
+        2,
+        3,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        3,
+        2
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        1.0,
+        0.0,
+        3.0,
+        4.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        1,
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        2,
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "expected": [
+        2,
+        2,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.49561023712158203
+      ],
+      "ints": [
+        1,
+        4,
+        3,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        0,
+        3,
+        0,
+        2,
+        3,
+        0
+      ],
+      "expected": [
+        0,
+        3,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        2,
+        3,
+        0,
+        3,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        2,
+        3,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.4798116683959961
+      ],
+      "ints": [
+        0,
+        3,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        0,
+        2
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        -4.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        3,
+        3,
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        1,
+        4,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        2,
+        4,
+        0,
+        3,
+        4,
+        3,
+        2,
+        4,
+        2
+      ],
+      "expected": [
+        4,
+        3,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.5752677917480469
+      ],
+      "ints": [
+        3,
+        1,
+        0,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        3,
+        2
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        2.0,
+        "NaN",
+        8.0,
+        "Infinity",
+        6.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        4,
+        4,
+        3,
+        2,
+        0,
+        4
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        0,
+        0,
+        4,
+        1,
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        0,
+        4,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        1,
+        0,
+        3,
+        2,
+        3,
+        3,
+        4,
+        3,
+        1,
+        3,
+        2,
+        2,
+        0,
+        4,
+        2,
+        2,
+        1,
+        2
+      ],
+      "expected": [
+        3,
+        3,
+        4,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.7363357543945312
+      ],
+      "ints": [
+        5,
+        3,
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        4,
+        3
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        "NaN",
+        3.0,
+        "Infinity",
+        1.0,
+        -1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        2,
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        0,
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "expected": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "expected": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        -1.0,
+        -2.0,
+        -3.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        "NaN",
+        "NaN"
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.8447418212890625
+      ],
+      "ints": [
+        5,
+        3,
+        0,
+        2,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [],
+      "ints": [],
+      "expected": []
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        7.0
+      ],
+      "minimize": false,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.8915643692016602
+      ],
+      "ints": [
+        5,
+        1,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        7.0,
+        7.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        1,
+        1,
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        3,
+        0,
+        3,
+        0,
+        3,
+        1,
+        1,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3,
+        1,
+        3,
+        0,
+        3
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [
+        0.5557432174682617
+      ],
+      "ints": [
+        3,
+        4,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        1,
+        3
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        1.0,
+        "-Infinity",
+        2.0,
+        "-Infinity"
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "method": "roulette",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        2,
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "method": "rank",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        1,
+        1,
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "method": "tournament1",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        1,
+        4,
+        1,
+        2,
+        2,
+        2
+      ],
+      "expected": [
+        1,
+        4,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "tournament3",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [
+        0,
+        4,
+        4,
+        0,
+        4,
+        1,
+        2,
+        3,
+        3,
+        1,
+        0,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3
+      ],
+      "expected": [
+        4,
+        4,
+        2,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "method": "universal",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.1922769546508789
+      ],
+      "ints": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        4,
+        4,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "method": "elite",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [],
+      "ints": [],
+      "expected": [
+        1,
+        4
+      ]
+    },
+    {
+      "method": "boltzmann",
+      "fitness": [
+        2.5,
+        1.0,
+        2.5,
+        4.0,
+        1.0
+      ],
+      "minimize": true,
+      "doubles": [
+        0.0,
+        0.125,
+        0.5,
+        0.875,
+        0.9999999999999999,
+        0.3
+      ],
+      "ints": [],
+      "expected": [
+        0,
+        0,
+        2,
+        4,
+        4,
+        1
+      ]
+    }
+  ],
+  "mutations": [
+    {
+      "method": "swap",
+      "genes": [
+        10
+      ],
+      "doubles": [],
+      "expected": [
+        10
+      ],
+      "ints": []
+    },
+    {
+      "method": "swap",
+      "genes": [
+        10,
+        11
+      ],
+      "doubles": [
+        0.6596126556396484
+      ],
+      "expected": [
+        11,
+        10
+      ],
+      "ints": [
+        1,
+        0
+      ]
+    },
+    {
+      "method": "swap",
+      "genes": [
+        10,
+        11,
+        12
+      ],
+      "doubles": [
+        0.6292724609375
+      ],
+      "expected": [
+        11,
+        10,
+        12
+      ],
+      "ints": [
+        0,
+        0
+      ]
+    },
+    {
+      "method": "swap",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.08818817138671875
+      ],
+      "expected": [
+        15,
+        11,
+        12,
+        13,
+        14,
+        10,
+        16
+      ],
+      "ints": [
+        0,
+        4
+      ]
+    },
+    {
+      "method": "swap",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.49969482421875
+      ],
+      "expected": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        15,
+        14
+      ],
+      "ints": [
+        6,
+        4
+      ]
+    },
+    {
+      "method": "swap",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.050248146057128906
+      ],
+      "expected": [
+        13,
+        11,
+        12,
+        10,
+        14,
+        15,
+        16
+      ],
+      "ints": [
+        3,
+        0
+      ]
+    },
+    {
+      "method": "inversion",
+      "genes": [
+        10
+      ],
+      "doubles": [],
+      "expected": [
+        10
+      ],
+      "ints": []
+    },
+    {
+      "method": "inversion",
+      "genes": [
+        10,
+        11
+      ],
+      "doubles": [
+        0.4118938446044922
+      ],
+      "expected": [
+        11,
+        10
+      ],
+      "ints": [
+        1,
+        0
+      ]
+    },
+    {
+      "method": "inversion",
+      "genes": [
+        10,
+        11,
+        12
+      ],
+      "doubles": [
+        0.9736661911010742
+      ],
+      "expected": [
+        10,
+        11,
+        12
+      ],
+      "ints": []
+    },
+    {
+      "method": "inversion",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.4941587448120117
+      ],
+      "expected": [
+        10,
+        11,
+        13,
+        12,
+        14,
+        15,
+        16
+      ],
+      "ints": [
+        2,
+        2
+      ]
+    },
+    {
+      "method": "inversion",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.4710531234741211
+      ],
+      "expected": [
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "ints": [
+        6,
+        0
+      ]
+    },
+    {
+      "method": "inversion",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.6670017242431641
+      ],
+      "expected": [
+        10,
+        11,
+        12,
+        15,
+        14,
+        13,
+        16
+      ],
+      "ints": [
+        3,
+        4
+      ]
+    },
+    {
+      "method": "insertion",
+      "genes": [
+        10
+      ],
+      "doubles": [],
+      "expected": [
+        10
+      ],
+      "ints": []
+    },
+    {
+      "method": "insertion",
+      "genes": [
+        10,
+        11
+      ],
+      "doubles": [
+        0.9935712814331055
+      ],
+      "expected": [
+        10,
+        11
+      ],
+      "ints": []
+    },
+    {
+      "method": "insertion",
+      "genes": [
+        10,
+        11,
+        12
+      ],
+      "doubles": [
+        0.36133575439453125
+      ],
+      "expected": [
+        10,
+        12,
+        11
+      ],
+      "ints": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "method": "insertion",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.30343151092529297
+      ],
+      "expected": [
+        11,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "ints": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "insertion",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.09976577758789062
+      ],
+      "expected": [
+        11,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "ints": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "method": "insertion",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.9814701080322266
+      ],
+      "expected": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "ints": []
+    },
+    {
+      "method": "scramble",
+      "genes": [
+        10
+      ],
+      "doubles": [],
+      "expected": [
+        10
+      ],
+      "ints": []
+    },
+    {
+      "method": "scramble",
+      "genes": [
+        10,
+        11
+      ],
+      "doubles": [
+        0.5094051361083984
+      ],
+      "expected": [
+        10,
+        11
+      ],
+      "ints": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "method": "scramble",
+      "genes": [
+        10,
+        11,
+        12
+      ],
+      "doubles": [
+        0.8456811904907227
+      ],
+      "expected": [
+        10,
+        11,
+        12
+      ],
+      "ints": []
+    },
+    {
+      "method": "scramble",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.19167137145996094
+      ],
+      "expected": [
+        10,
+        11,
+        12,
+        14,
+        13,
+        15,
+        16
+      ],
+      "ints": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "method": "scramble",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.27117156982421875
+      ],
+      "expected": [
+        10,
+        11,
+        13,
+        14,
+        12,
+        15,
+        16
+      ],
+      "ints": [
+        2,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "method": "scramble",
+      "genes": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "doubles": [
+        0.3260774612426758
+      ],
+      "expected": [
+        10,
+        11,
+        14,
+        12,
+        13,
+        15,
+        16
+      ],
+      "ints": [
+        4,
+        2,
+        3,
+        2
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "method": "one",
+      "a": [
+        0
+      ],
+      "b": [
+        10
+      ],
+      "ints": [],
+      "expected": [
+        [
+          10
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "method": "uniform",
+      "a": [
+        0
+      ],
+      "b": [
+        10
+      ],
+      "expected": [
+        [
+          10
+        ],
+        [
+          0
+        ]
+      ],
+      "ints": [
+        1
+      ]
+    },
+    {
+      "method": "one",
+      "a": [
+        0,
+        1
+      ],
+      "b": [
+        10,
+        11
+      ],
+      "ints": [
+        1
+      ],
+      "expected": [
+        [
+          0,
+          11
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "method": "two",
+      "a": [
+        0,
+        1
+      ],
+      "b": [
+        10,
+        11
+      ],
+      "ints": [
+        0,
+        1
+      ],
+      "expected": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "method": "uniform",
+      "a": [
+        0,
+        1
+      ],
+      "b": [
+        10,
+        11
+      ],
+      "expected": [
+        [
+          10,
+          11
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "ints": [
+        1,
+        1
+      ]
+    },
+    {
+      "method": "one",
+      "a": [
+        0,
+        1,
+        2
+      ],
+      "b": [
+        10,
+        11,
+        12
+      ],
+      "ints": [
+        2
+      ],
+      "expected": [
+        [
+          0,
+          1,
+          12
+        ],
+        [
+          10,
+          11,
+          2
+        ]
+      ]
+    },
+    {
+      "method": "two",
+      "a": [
+        0,
+        1,
+        2
+      ],
+      "b": [
+        10,
+        11,
+        12
+      ],
+      "ints": [
+        0,
+        2
+      ],
+      "expected": [
+        [
+          10,
+          11,
+          2
+        ],
+        [
+          0,
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "method": "uniform",
+      "a": [
+        0,
+        1,
+        2
+      ],
+      "b": [
+        10,
+        11,
+        12
+      ],
+      "expected": [
+        [
+          10,
+          11,
+          2
+        ],
+        [
+          0,
+          1,
+          12
+        ]
+      ],
+      "ints": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "one",
+      "a": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "b": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "ints": [
+        1
+      ],
+      "expected": [
+        [
+          0,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          10,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "method": "two",
+      "a": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "b": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "ints": [
+        4,
+        6
+      ],
+      "expected": [
+        [
+          0,
+          1,
+          2,
+          3,
+          14,
+          15
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "method": "uniform",
+      "a": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "b": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "expected": [
+        [
+          0,
+          1,
+          2,
+          13,
+          14,
+          5
+        ],
+        [
+          10,
+          11,
+          12,
+          3,
+          4,
+          15
+        ]
+      ],
+      "ints": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "method": "one",
+      "a": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "b": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "ints": [
+        4
+      ],
+      "expected": [
+        [
+          0,
+          1,
+          2,
+          3,
+          14,
+          15
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "method": "two",
+      "a": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "b": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "ints": [
+        1,
+        2
+      ],
+      "expected": [
+        [
+          0,
+          11,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          10,
+          1,
+          12,
+          13,
+          14,
+          15
+        ]
+      ]
+    },
+    {
+      "method": "uniform",
+      "a": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "b": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "expected": [
+        [
+          10,
+          1,
+          12,
+          13,
+          4,
+          15
+        ],
+        [
+          0,
+          11,
+          2,
+          3,
+          14,
+          5
+        ]
+      ],
+      "ints": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    }
+  ]
+}

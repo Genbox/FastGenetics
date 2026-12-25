@@ -1,0 +1,8 @@
+<Project Sdk="Genbox.Sdk.Example">
+
+  <PropertyGroup>
+    <IsAotCompatible>true</IsAotCompatible>
+    <PublishAot Condition="'$(NativeExample)' == 'true'">true</PublishAot>
+  </PropertyGroup>
+
+</Project>
